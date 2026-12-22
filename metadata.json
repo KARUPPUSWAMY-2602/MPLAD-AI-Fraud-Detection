@@ -1,0 +1,6 @@
+{
+  "name": "MPLAD-AI-Fraud-Detection",
+  "description": "AI-powered enterprise portal for detecting anomalies, fraud, and inefficiencies in MPLAD Scheme implementation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
